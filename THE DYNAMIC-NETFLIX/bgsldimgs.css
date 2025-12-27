@@ -1,0 +1,187 @@
+.sldcont1 {
+    height: 630px;
+
+
+    background-color: black;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 400px 1fr 1fr;
+    justify-items: center;
+    row-gap: 10px;
+
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    overflow: hidden;
+}
+
+.sldcont2 {
+    grid-row: 1/4;
+    grid-column: 1/4;
+
+
+
+
+
+    border: 20px solid black;
+   
+    height: 630px;
+    /* width: 80vw; */
+    filter: contrast(120%) brightness(30%);
+
+    transform: rotateZ(10deg)  scale(150%) scaleY(110%) ;
+    
+    
+
+
+    /* margin: auto; */
+
+    background-color: rgb(0, 0, 0);
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 400px 1fr 1fr;
+    justify-items: center;
+    row-gap: 10px;
+
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    overflow: hidden;
+}
+
+.ambox {
+
+    background-color: rgb(255, 235, 211);
+    height: 200px;
+    width: 390px;
+    border-radius: 2%;
+    position: relative;
+    left: -400px;
+    overflow: hidden;
+    grid-column: 1/2;
+    display: grid;
+
+    grid-template-columns: 5px 380px 5px;
+    grid-template-rows: 5px 190px 5px;
+    justify-items: center;
+}
+
+.ambox1,
+.ambox2,
+.ambox3,
+.ambox4,
+.ambox5,
+.ambox6 {
+    grid-row: 1/2;
+}
+
+.amboxa1,
+.amboxa2,
+.amboxa3,
+.amboxa4,
+.amboxa5,
+.amboxa6 {
+    grid-row: 2/3;
+}
+
+.amboxb1,
+.amboxb2,
+.amboxb3,
+.amboxb4,
+.amboxb5,
+.amboxb6 {
+    grid-row: 3/4;
+}
+
+.ambox1 {
+    animation: ambox 12s linear infinite;
+}
+
+.ambox2 {
+    animation: ambox 12s linear -2s infinite;
+}
+
+.ambox3 {
+    animation: ambox 12s linear -4s infinite;
+}
+
+.ambox4 {
+    animation: ambox 12s linear -6s infinite;
+}
+
+.ambox5 {
+    animation: ambox 12s linear -8s infinite;
+}
+
+.ambox6 {
+    animation: ambox 12s linear -10s infinite;
+}
+
+.amboxb1 {
+    animation: ambox 6s linear infinite;
+}
+
+.amboxb2 {
+    animation: ambox 6s linear -1s infinite;
+}
+
+.amboxb3 {
+    animation: ambox 6s linear -2s infinite;
+}
+
+.amboxb4 {
+    animation: ambox 6s linear -3s infinite;
+}
+
+.amboxb5 {
+    animation: ambox 6s linear -4s infinite;
+}
+
+.amboxb6 {
+    animation: ambox 6s linear -5s infinite;
+}
+
+.amboxa1 {
+    animation: ambox 24s linear infinite reverse;
+}
+
+.amboxa2 {
+    animation: ambox 24s linear -4s infinite reverse;
+}
+
+.amboxa3 {
+    animation: ambox 24s linear -8s infinite reverse;
+}
+
+.amboxa4 {
+    animation: ambox 24s linear -12s infinite reverse;
+}
+
+.amboxa5 {
+    animation: ambox 24s linear -16s infinite reverse;
+}
+
+.amboxa6 {
+    animation: ambox 24s linear -20s infinite reverse;
+}
+
+@keyframes ambox {
+    from {
+        left: -400px;
+    }
+
+    to {
+        left: 2000px;
+    }
+}
+
+
+.ntflximg {
+    border-radius: 2%;
+    grid-row: 2/3;
+    grid-column: 2/3;
+    height: 190px;
+    /* width: 380px;  */
+}

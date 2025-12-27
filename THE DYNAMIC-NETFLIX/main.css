@@ -1,0 +1,10 @@
+.main{
+    background-color: rgb(1, 0, 17);
+}
+.disp{
+    min-height: 360px;
+    background-color: rgb(1, 0, 17);
+    border-bottom: 1px solid white;
+    width: 90vw;
+    margin: auto;
+}
